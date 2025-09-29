@@ -29,12 +29,15 @@ public class Main {
                 Input: nums = [3,3], target = 6
                 Output: [0,1]""");
 
-        System.out.println("--------Solutions---------");
+        System.out.println("--------Solutions--------");
         TwoSum ts = new TwoSum();
         int[] numberArray = new int[]{2,7,11,15};
         int target = 9;
         int[] result = ts.twoSum(numberArray, target);
         System.out.println(Arrays.toString(result));
+        OptimizeTwoSum optimizeTwoSum = new OptimizeTwoSum();
+        int[] result2 = optimizeTwoSum.twoSum(numberArray, target);
+        System.out.println(Arrays.toString(result2));
 
     }
 }
